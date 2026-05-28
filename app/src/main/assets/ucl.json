@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "questionText": "Which club has won the most UEFA Champions League titles?",
+      "options": ["AC Milan", "Real Madrid", "Bayern Munich", "Liverpool"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Who is the all-time top scorer in the UEFA Champions League?",
+      "options": ["Lionel Messi", "Cristiano Ronaldo", "Robert Lewandowski", "Karim Benzema"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club won the UEFA Champions League in 2023?",
+      "options": ["Inter Milan", "Manchester City", "Real Madrid", "Chelsea"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club completed a treble including the UCL in 1999?",
+      "options": ["Barcelona", "Manchester United", "Bayern Munich", "Juventus"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which player scored twice in the 2014 UCL final?",
+      "options": ["Cristiano Ronaldo", "Gareth Bale", "Sergio Ramos", "Ángel Di María"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club is known as 'Los Blancos'?",
+      "options": ["Barcelona", "Real Madrid", "Valencia", "Sevilla"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club won the UCL in 2012?",
+      "options": ["Bayern Munich", "Chelsea", "Barcelona", "Real Madrid"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club has the nickname 'The Reds' and has won multiple UCL titles?",
+      "options": ["Manchester United", "Liverpool", "Arsenal", "Chelsea"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Who scored the winning goal in the 1999 UCL final?",
+      "options": ["Ole Gunnar Solskjær", "Teddy Sheringham", "David Beckham", "Ryan Giggs"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club won three consecutive UCL titles from 2016 to 2018?",
+      "options": ["Barcelona", "Bayern Munich", "Real Madrid", "Juventus"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which Italian club has the most UCL titles?",
+      "options": ["Inter Milan", "Juventus", "AC Milan", "Roma"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which club lost the 2023 UCL final?",
+      "options": ["Inter Milan", "PSG", "Liverpool", "Chelsea"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which stadium hosted the 2022 UCL final?",
+      "options": ["Wembley", "Stade de France", "San Siro", "Camp Nou"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which player has the most assists in UCL history?",
+      "options": ["Lionel Messi", "Cristiano Ronaldo", "Xavi", "Ryan Giggs"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club won the first ever European Cup?",
+      "options": ["Benfica", "Real Madrid", "AC Milan", "Ajax"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club famously came back from 3-0 down against Barcelona in 2019?",
+      "options": ["Liverpool", "Chelsea", "Real Madrid", "Roma"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which manager has won the most UCL titles?",
+      "options": ["Pep Guardiola", "Carlo Ancelotti", "Zinedine Zidane", "Sir Alex Ferguson"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club won the 2020 UCL?",
+      "options": ["PSG", "Bayern Munich", "Liverpool", "Manchester City"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club is based in Paris and reached the UCL final in 2020?",
+      "options": ["Lyon", "Marseille", "PSG", "Monaco"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which English club has the most UCL titles?",
+      "options": ["Manchester United", "Chelsea", "Liverpool", "Manchester City"],
+      "correctAnswerIndex": 2
+    }
+  ]
+}

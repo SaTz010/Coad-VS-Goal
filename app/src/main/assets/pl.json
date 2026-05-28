@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "questionText": "Which club has won the most Premier League titles?",
+      "options": ["Manchester United", "Manchester City", "Chelsea", "Liverpool"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Who won the Premier League 2022–23 season?",
+      "options": ["Arsenal", "Manchester City", "Liverpool", "Chelsea"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Who holds the record for most goals in a single season?",
+      "options": ["Erling Haaland", "Mohamed Salah", "Alan Shearer", "Harry Kane"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club went unbeaten in 2003–04?",
+      "options": ["Chelsea", "Arsenal", "Liverpool", "Man United"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Who is the all-time top scorer?",
+      "options": ["Wayne Rooney", "Harry Kane", "Alan Shearer", "Aguero"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which club won the Premier League in 2015–16?",
+      "options": ["Leicester City", "Arsenal", "Chelsea", "Tottenham"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club has the nickname 'The Blues'?",
+      "options": ["Chelsea", "Everton", "Man City", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club plays at Anfield?",
+      "options": ["Liverpool", "Everton", "Chelsea", "Arsenal"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which manager has won the most PL titles?",
+      "options": ["Pep Guardiola", "Sir Alex Ferguson", "Jose Mourinho", "Arsene Wenger"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club plays at Old Trafford?",
+      "options": ["Liverpool", "Manchester United", "Man City", "Leeds"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club is known as 'The Gunners'?",
+      "options": ["Chelsea", "Arsenal", "Tottenham", "West Ham"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club won the 2020–21 season?",
+      "options": ["Man City", "Liverpool", "Chelsea", "Man United"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club plays at Stamford Bridge?",
+      "options": ["Chelsea", "Fulham", "Arsenal", "Tottenham"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club is Tottenham’s main rival?",
+      "options": ["Chelsea", "Arsenal", "West Ham", "Fulham"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which club won the first Premier League season (1992–93)?",
+      "options": ["Man United", "Liverpool", "Arsenal", "Leeds"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club is based in Manchester besides United?",
+      "options": ["City", "Rovers", "Albion", "County"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club is known as 'The Reds'?",
+      "options": ["Liverpool", "Man United", "Both", "None"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Which club plays at Etihad Stadium?",
+      "options": ["Man City", "Man United", "Chelsea", "Arsenal"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club is known for 'You'll Never Walk Alone'?",
+      "options": ["Liverpool", "Chelsea", "Arsenal", "Everton"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club finished second in 2022–23?",
+      "options": ["Arsenal", "Man United", "Liverpool", "Chelsea"],
+      "correctAnswerIndex": 0
+    }
+  ]
+}

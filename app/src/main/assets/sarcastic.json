@@ -1,0 +1,104 @@
+{
+  "questions": [
+    {
+      "questionText": "Which club mastered the 'financial levers' strategy just to stay competitive in the last few seasons?",
+      "options": ["Barcelona", "Chelsea", "Arsenal", "Real Madrid"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club spent huge money recently but still looks like a team under construction every weekend?",
+      "options": ["Chelsea", "Manchester City", "Bayern Munich", "Inter Milan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club pushed for the title recently but still gave fans flashbacks of late-season collapses?",
+      "options": ["Arsenal", "Liverpool", "Napoli", "Atletico Madrid"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club casually won the Champions League again while everyone else was busy rebuilding?",
+      "options": ["Real Madrid", "PSG", "Manchester United", "Juventus"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club dominated Ligue 1 recently but still can’t figure out Champions League knockouts?",
+      "options": ["PSG", "Lyon", "Monaco", "Marseille"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club keeps signing young talent but still struggles to look like a finished team?",
+      "options": ["Chelsea", "Barcelona", "Dortmund", "Ajax"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club looks unstoppable in the Premier League but occasionally forgets UCL knockout rules?",
+      "options": ["Manchester City", "Liverpool", "Arsenal", "Tottenham"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club had a 'we are back' season only to remind fans it was temporary?",
+      "options": ["Manchester United", "AC Milan", "Roma", "Sevilla"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club went from European giants to 'let’s trust the rebuild again' in recent seasons?",
+      "options": ["Barcelona", "Juventus", "Manchester United", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club finally won the Premier League again recently but still gets compared to its past dominance?",
+      "options": ["Liverpool", "Arsenal", "Chelsea", "Leicester City"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club consistently reaches late UCL stages but sometimes forgets how to finish the job?",
+      "options": ["Manchester City", "PSG", "Arsenal", "Inter Milan"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club’s strategy lately seems to be 'buy now, figure it out later'?",
+      "options": ["Chelsea", "PSG", "Manchester United", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club made a strong comeback to win La Liga recently while others were distracted?",
+      "options": ["Barcelona", "Real Madrid", "Atletico Madrid", "Sevilla"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club had a fairytale Serie A win recently and then struggled to maintain that level?",
+      "options": ["Napoli", "AC Milan", "Inter Milan", "Roma"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club keeps promising a 'project' that always feels one season away?",
+      "options": ["Arsenal", "Tottenham", "Chelsea", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club looks dominant domestically but still faces questions in Europe?",
+      "options": ["Bayern Munich", "PSG", "Manchester City", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club went from dominance to rebuilding after losing a generational player recently?",
+      "options": ["Barcelona", "Juventus", "Manchester United", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club continues to rely on clutch moments rather than consistent dominance in big games?",
+      "options": ["Real Madrid", "Liverpool", "Inter Milan", "Chelsea"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "questionText": "Which club shows flashes of brilliance but struggles with consistency week-to-week?",
+      "options": ["Manchester United", "Chelsea", "Tottenham", "All of the above"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "questionText": "Which club always seems one signing away from being 'complete' every transfer window?",
+      "options": ["Arsenal", "Manchester United", "Chelsea", "All of the above"],
+      "correctAnswerIndex": 3
+    }
+  ]
+}
